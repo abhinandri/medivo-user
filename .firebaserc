@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "drapp-aed21"
+  },
+  "targets": {
+    "drapp-aed21": {
+      "hosting": {
+        "medivo-privacy": [
+          "medivo-privacy"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

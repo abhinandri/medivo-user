@@ -1,0 +1,49 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "drapp-aed21",
+          "appId": "1:60602478316:android:97f40ec3e6a2798ceaffc9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "drapp-aed21",
+          "configurations": {
+            "android": "1:60602478316:android:97f40ec3e6a2798ceaffc9",
+            "ios": "1:60602478316:ios:2f7ea97d358b9729eaffc9"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+
+  ,
+"hosting": [
+  {
+    "target": "medivo-privacy",
+    "public": "privacy-policy",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+]
+}
